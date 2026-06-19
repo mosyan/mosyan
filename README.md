@@ -54,11 +54,18 @@ I am a highly ambitious and dedicated engineer engineering at the intersection o
 [🎨_DESIGN]     ==> Figma // Adobe_Photoshop // Adobe_Illustrator
 [💻_FRONTEND]   ==> JavaScript_ES6 // TypeScript // React.js // Next.js // TailwindCSS // Bootstrap
 [🌐_BACKEND]    ==> PHP // Laravel_Ecosystem // Node.js // Express // Python // Django // Golang
+[🧠_CACHING//SEARCH] ==> Redis // Memcached // Elasticsearch // Meilisearch
+[🗂️_MESSAGE//BROKERS] ==> RabbitMQ // Apache_Kafka // Redis_PubSub
 [📱_MOBILE]     ==> Flutter // React_Native // Kotlin // Swift // Android_Studio // Apple_iOS
 [🤖_AI//ENGINE] ==> OpenAI_API // Google_Gemini_API // Anthropic_Claude_API // LangChain // LlamaIndex // Vector_DBs
-[⚙️_INFRA//DB]  ==> GitHub_Actions_CICD // Docker // Linux // Nginx_Server // MySQL_Database
+[☁️_CLOUD INFRA] ==> Amazon_Web_Services_(AWS) // Microsoft_Azure // Digital_Ocean // Google_Cloud_Platform_(GCP)
+[🔌_INTEGRATIONS]==> Google_APIs_(Maps,_Auth,_Drive_etc.) // Third_Party_Gateways // RESTful_&_GraphQL_APIs
+[⚙️_INFRA//DB]  ==> GitHub_Actions_CICD // Docker // Linux // Nginx_Server // MySQL_Database // PostgreSQL // MariaDB
+[📊_MONITORING//LOGS] ==> Prometheus // Grafana // ELK_Stack // Sentry // New_Relic
+[🛡️_CYBER//SECURITY] ==> Cloudflare_WAF // OWASP_Top_10 // SSL_TLS // Kali_Linux // SonarQube
 [🌐_NETWORKING] ==> MikroTik_RouterOS // Juniper_Junos // Proxmox_VE // Load_Balancing // VPN_Tunnels etc.
 [🔌_IOT//SMART] ==> Smart_Home // Smart_Office // Autogate_Systems // IP_CCTV_Networks // Telemetry // Custom Layering Software by multivarious protocols IOT.
+
 ```
 
 ---
@@ -74,5 +81,5 @@ I am a highly ambitious and dedicated engineer engineering at the intersection o
 
 ### ⚡ [ESTABLISH_CONNECTION]
 - 📥 **Secure Line (LinkedIn):** [in/mosyan](https://linkedin.com/in/mosyan)
-- 🌐 **Main Node (Website):** [mosyan.dev](https://mosyan.dev)
+- 🌐 **Main Node (Website):** [mosyans.web.id](https://mosyans.web.id)
 - 🆔 **Digital Signature (ORCID):** [0009-0000-1621-5418](https://orcid.org)

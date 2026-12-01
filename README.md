@@ -1,5 +1,7 @@
-# ⚡ MOCHAMAD SYAIFUL ANWAR // SYSTEM_ARCHITECT 🚀
-
+# MOCHAMAD SYAIFUL ANWAR // SOFTWARE ENGINEER - SYSTEM_ARCHITECT 🚀
+<p align="center">                                                                                                             
+  <img src="./cover.jpg" alt="Mochamad Syaiful Anwar Profile Cover" width="100%" />                                            
+</p> 
 <p align="center">
   🌐 <b>[MOSYAN_MAIN_NODE]</b>
 </p>
@@ -82,4 +84,5 @@ I am a highly ambitious and dedicated engineer engineering at the intersection o
 ### ⚡ [ESTABLISH_CONNECTION]
 - 📥 **Secure Line (LinkedIn):** [in/mosyan](https://linkedin.com/in/mosyan)
 - 🌐 **Main Node (Website):** [mosyans.web.id](https://mosyans.web.id)
-- 🆔 **Digital Signature (ORCID):** [0009-0000-1621-5418](https://orcid.org)
+- 🆔 **Digital Signature (ORCID):** [0009-0000-1621-5418](https://orcid.org/0009-0000-1621-5418)
+- 📚 **Google Scholar (Citations):** [Mochamad Syaiful Anwar](https://scholar.google.com/citations?user=rW-SKw0AAAAJ)
